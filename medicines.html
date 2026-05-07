@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Medicines</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">💊 MedicoCare</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="cart.html">Cart 🛒 <span id="count">0</span></a>
+    </nav>
+</header>
+
+<h2 class="title">Available Medicines</h2>
+
+<div class="grid">
+
+    <div class="card">
+        <img src="./aset/para.png">
+        <h3>Paracetamol</h3>
+        <p>₹50</p>
+        <button onclick="addToCart('Paracetamol',50)">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="./aset/syrup.png">
+        <h3>Cough Syrup</h3>
+        <p>₹120</p>
+        <button onclick="addToCart('Cough Syrup',120)">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="./aset/vitamin.png">
+        <h3>Vitamin Tablets</h3>
+        <p>₹200</p>
+        <button onclick="addToCart('Vitamin Tablets',200)">Add to Cart</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
